@@ -3,7 +3,7 @@
 
 Osoby już zapisane i przyjete
 56050 Rafał Leszczyński
-
+56006 Andrzej Hornowski
 
 Zaprosić:
-56009 Laura
+56009 Laura Jarosz
